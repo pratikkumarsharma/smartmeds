@@ -1,12 +1,12 @@
 {
-  "rewrites": [
-    {
-      "source": "/api/(.*)",
-      "destination": "https://smartmeds-gf38.onrender.com/api/$1"
-    },
-    {
-      "source": "/(.*)",
-      "destination": "/index.html"
-    }
-  ]
+    "rewrites": [
+        {
+            "source": "/api/:match*",
+            "destination": "https://smartmeds-gf38.onrender.com/api/:match*"
+        },
+        {
+            "source": "/:path*",
+            "destination": "/index.html"
+        }
+    ]
 }
