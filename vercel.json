@@ -1,8 +1,8 @@
 {
   "rewrites": [
     {
-      "source": "/api/:match*",
-      "destination": "https://YOUR_RENDER_URL.onrender.com/api/:match*"
+      "source": "/api/(.*)",
+      "destination": "https://smartmeds-gf38.onrender.com/api/$1"
     },
     {
       "source": "/(.*)",
