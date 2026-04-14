@@ -1,0 +1,16 @@
+services:
+  - type: web
+    name: smartmeds-backend
+    env: python
+    rootDir: backend
+    buildCommand: pip install -r requirements.txt
+    startCommand: gunicorn app:app --bind 0.0.0.0:$PORT
+    envVars:
+      - key: PYTHON_VERSION
+        value: 3.11.0
+      # You will need to manually add these to Render dashboard later
+      # as sync: false prevents Render from storing secrets in the setup:
+      - key: GEMINI_API_KEY
+        sync: false
+      - key: GROQ_API_KEY
+        sync: false

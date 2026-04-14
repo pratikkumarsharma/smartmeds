@@ -1,0 +1,13 @@
+flask
+flask-cors
+httpx
+python-dotenv
+google-genai
+gunicorn
+groq
+beautifulsoup4
+requests
+supabase
+
+spacy
+
